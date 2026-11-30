@@ -8,9 +8,11 @@
   <strong>Full-stack · AI applications </strong>
 </p>
 
----
 
-I'm Hassan, a recent graduate building web applications, AI assistants, and browser tools. I work across the whole product from APIs and databases to the interface people use.
+<p align="center">
+Building web applications, AI assistants, and browser tools.
+</p>
+
 
 ### Selected work
 
